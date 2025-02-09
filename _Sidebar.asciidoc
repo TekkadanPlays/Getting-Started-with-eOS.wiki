@@ -1,4 +1,4 @@
-.Getting Started
+.link:./getting-started[Getting Started]
 [%collapsible]
 ====
 . link:./subitem1[Initialization]
