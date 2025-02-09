@@ -1,0 +1,12 @@
+.link:./Home[Getting Started]
+[%collapsible]
+====
+. link:./Embracing-i3[Embracing-i3]
+. link:./Initialization[Initialization]
+====
+.Main 2
+[%collapsible]
+====
+. link:./subitem3[Subitem 3]
+. link:./subitem4[Subitem 4]
+====
