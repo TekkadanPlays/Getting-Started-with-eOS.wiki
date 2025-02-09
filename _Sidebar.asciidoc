@@ -1,7 +1,7 @@
 .link:./getting-started[Getting Started]
 [%collapsible]
 ====
-. link:./Embracing-i3[Embracing-i3]
+. link:./Embracing-i3[Embracing i3]
 . link:./subitem2[Initialization]
 ====
 .Main 2
