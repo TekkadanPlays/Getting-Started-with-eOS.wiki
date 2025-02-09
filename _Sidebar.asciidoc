@@ -1,4 +1,4 @@
-.link:./getting-started[Getting-Started]
+.link:./getting-started[Getting Started]
 [%collapsible]
 ====
 . link:./Embracing-i3[Embracing-i3]
