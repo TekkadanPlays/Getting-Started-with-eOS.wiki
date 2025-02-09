@@ -1,6 +1,8 @@
+<br>
+
 # Getting started with [endeavourOS](https://endeavouros.com/) and [i3-wm](https://i3wm.org/)
 
-This guide is my attempt to share a distributable and recyclable setup without compromising the integrity of new users who might want to figure it out on their own, or do things their own way.
+This guide is my attempt to share a distributable and recyclable environment without compromising the integrity of new users who might want to figure it out on their own, or do things their own way.
 
 eOS is a lightweight distro that ships with a minimum amount of pre-installed apps.
 
